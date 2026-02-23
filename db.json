@@ -1,0 +1,491 @@
+{
+  "products": [
+    {
+      "id": "PROD-001",
+      "name": "1 Kg Lüks Kavrulmuş Fındık",
+      "description": "Özel harman çifte kavrulmuş Giresun fındığı.",
+      "price": 202,
+      "stock": 15,
+      "category": "Kavrulmuş",
+      "weight": "1 kg",
+      "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=800&auto=format&fit=crop",
+      "createdAt": "2026-02-17T20:49:09.970Z",
+      "bom": [
+        {
+          "materialId": "MAT-PKG-002",
+          "quantity": 12,
+          "component": "350gr Cam Kavanoz (Altıgen)",
+          "unit": "adet"
+        }
+      ],
+      "updatedAt": "2026-02-17T21:03:26.092Z"
+    },
+    {
+      "id": "PROD-002",
+      "name": "Geleneksel Fındık Ezmesi (350gr)",
+      "description": "%70 fındık oranıyla kahvaltıların vazgeçilmezi.",
+      "price": 220,
+      "stock": 40,
+      "category": "Ezme",
+      "weight": "350 gr",
+      "image": "https://images.unsplash.com/photo-1615485925694-a039163d80b9?q=80&w=800&auto=format&fit=crop",
+      "createdAt": "2026-02-17T20:49:09.970Z",
+      "bom": [
+        {
+          "materialId": "MAT-SEMI-003",
+          "quantity": 0.245
+        },
+        {
+          "materialId": "MAT-RAW-002",
+          "quantity": 0.105
+        },
+        {
+          "materialId": "MAT-PKG-002",
+          "quantity": 1
+        },
+        {
+          "materialId": "MAT-PKG-003",
+          "quantity": 1
+        },
+        {
+          "materialId": "MAT-LBL-001",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "category": "kabuklu",
+      "weight": "1 kg",
+      "bom": [
+        {
+          "materialId": "MAT-PKG-001",
+          "quantity": 10,
+          "component": "1kg Doypack Poşet (Kilitli)",
+          "unit": "adet"
+        }
+      ],
+      "materialType": "Gıda",
+      "materialKind": "Standart",
+      "name": "test1",
+      "description": "TEST malzemesi",
+      "stock": 102,
+      "price": 92,
+      "id": "1771362480046",
+      "createdAt": "2026-02-17T21:08:00.047Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-2026-001",
+      "orderNumber": 1007,
+      "userId": "USR-1770670265391",
+      "fullName": "Samet Baran",
+      "email": "sdasd@hotmail.com",
+      "phone": "0532 123 45 67",
+      "address": "Cumhuriyet Mah. Çınar Sok. No:5 D:2",
+      "city": "İstanbul",
+      "district": "Kadıköy",
+      "companyName": "",
+      "isGuest": false,
+      "status": "DELIVERED",
+      "paymentMethod": "credit_card",
+      "items": [
+        {
+          "productId": "PROD-001",
+          "name": "1 Kg Lüks Kavrulmuş Fındık",
+          "price": 750,
+          "quantity": 2,
+          "lineTotal": 1500,
+          "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=800&auto=format&fit=crop"
+        },
+        {
+          "productId": "PROD-002",
+          "name": "Geleneksel Fındık Ezmesi (350gr)",
+          "price": 220,
+          "quantity": 1,
+          "lineTotal": 220,
+          "image": "https://images.unsplash.com/photo-1615485925694-a039163d80b9?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "totalAmount": 1720,
+      "createdAt": "2026-02-10T20:51:08.946Z",
+      "updatedAt": "2026-02-12T20:51:08.947Z",
+      "shippingCarrier": "Yurtiçi Kargo",
+      "trackingNumber": "KB-42354321"
+    },
+    {
+      "id": "ORD-2026-002",
+      "orderNumber": 1008,
+      "userId": null,
+      "fullName": "Ahmet Veli",
+      "email": "ahmet.veli@example.com",
+      "phone": "0544 987 65 43",
+      "address": "Mimar Sinan Mah. Ata Cad. Yeşil Apt. No:12",
+      "city": "Ankara",
+      "companyName": "Veli Ticaret",
+      "isGuest": true,
+      "status": "PROCESSING",
+      "paymentMethod": "bank_transfer",
+      "items": [
+        {
+          "productId": "PROD-001",
+          "name": "1 Kg Lüks Kavrulmuş Fındık",
+          "price": 750,
+          "quantity": 5,
+          "lineTotal": 3750,
+          "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "totalAmount": 3750,
+      "createdAt": "2026-02-15T20:51:08.947Z",
+      "updatedAt": "2026-02-15T20:51:08.947Z"
+    },
+    {
+      "id": "ORD-2026-003",
+      "orderNumber": 1009,
+      "userId": "USR-1770889546834",
+      "fullName": "Ayşe Yılmaz",
+      "email": "bsametbaran@hotmail.com",
+      "phone": "0533 111 22 33",
+      "address": "Güzelyalı Mah. Sahil Yolu No:45",
+      "city": "İzmir",
+      "companyName": "",
+      "isGuest": false,
+      "status": "SHIPPED",
+      "paymentMethod": "credit_card",
+      "items": [
+        {
+          "productId": "PROD-002",
+          "name": "Geleneksel Fındık Ezmesi (350gr)",
+          "price": 220,
+          "quantity": 3,
+          "lineTotal": 660,
+          "image": "https://images.unsplash.com/photo-1615485925694-a039163d80b9?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "totalAmount": 660,
+      "createdAt": "2026-02-16T20:51:08.947Z",
+      "updatedAt": "2026-02-17T20:51:08.947Z",
+      "shippingCarrier": "Sürat Kargo",
+      "trackingNumber": "123214214"
+    },
+    {
+      "id": "ORD-2026-004",
+      "orderNumber": 1010,
+      "userId": null,
+      "fullName": "Mehmet Demir",
+      "email": "mehmet.demir@test.com",
+      "phone": "0555 555 55 55",
+      "address": "Sanayi Mah. 1. Cadde No:1",
+      "city": "Bursa",
+      "companyName": "",
+      "isGuest": true,
+      "status": "PENDING_PAYMENT",
+      "paymentMethod": "bank_transfer",
+      "items": [
+        {
+          "productId": "PROD-001",
+          "name": "1 Kg Lüks Kavrulmuş Fındık",
+          "price": 750,
+          "quantity": 1,
+          "lineTotal": 750,
+          "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "totalAmount": 750,
+      "createdAt": "2026-02-17T20:51:08.947Z",
+      "updatedAt": "2026-02-17T20:51:08.947Z"
+    },
+    {
+      "id": "ORD-2026-005",
+      "orderNumber": 1011,
+      "userId": "USR-1770670265391",
+      "fullName": "Samet Baran",
+      "email": "sdasd@hotmail.com",
+      "phone": "0532 123 45 67",
+      "address": "Hatalı Adres Denemesi Mah.",
+      "city": "İstanbul",
+      "companyName": "",
+      "isGuest": false,
+      "status": "CANCELLED",
+      "paymentMethod": "credit_card",
+      "items": [
+        {
+          "productId": "PROD-002",
+          "name": "Geleneksel Fındık Ezmesi (350gr)",
+          "price": 220,
+          "quantity": 10,
+          "lineTotal": 2200,
+          "image": "https://images.unsplash.com/photo-1615485925694-a039163d80b9?q=80&w=800&auto=format&fit=crop"
+        }
+      ],
+      "totalAmount": 2200,
+      "createdAt": "2026-02-07T20:51:08.947Z",
+      "updatedAt": "2026-02-08T20:51:08.947Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "USR-1770670265391",
+      "name": "sametbaran",
+      "username": "sdasd@hotmail.com",
+      "email": "sdasd@hotmail.com",
+      "password": "$2b$10$FzMx1EupLKIYqZWR6hsK5.b6Q9VD41tfZF7up/eclwHKmBSQJVeTC",
+      "role": "user",
+      "createdAt": "2026-02-09T20:51:05.391Z"
+    },
+    {
+      "id": "USR-1770889546834",
+      "name": "sametbaran",
+      "username": "bsametbaran@hotmail.com",
+      "email": "bsametbaran@hotmail.com",
+      "password": "$2b$10$aZdd.LxpwqDpFX4KJ5ZPv.AqQ.8pCtVUqPR2Tcx/UG7KlAAXJsh3C",
+      "role": "user",
+      "createdAt": "2026-02-12T09:45:46.834Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "REV-1770726382466",
+      "productId": "general",
+      "userName": "ERCAB",
+      "userEmail": "",
+      "rating": 5,
+      "comment": "QE12321312",
+      "status": "approved",
+      "createdAt": "2026-02-10T12:26:22.466Z"
+    },
+    {
+      "id": "REV-1770889328776",
+      "productId": "general",
+      "userName": "sametba",
+      "userEmail": "",
+      "rating": 5,
+      "comment": "yorum yapıyorum",
+      "status": "approved",
+      "createdAt": "2026-02-12T09:42:08.776Z"
+    },
+    {
+      "id": "REV-1770889349365",
+      "productId": "p1",
+      "userName": "samet",
+      "userEmail": "",
+      "rating": 5,
+      "comment": "ürün çok iyi",
+      "status": "approved",
+      "createdAt": "2026-02-12T09:42:29.365Z"
+    }
+  ],
+  "banners": [
+    {
+      "id": "b1",
+      "title": "Başiskele'nin Kalbinden fındık. yeri",
+      "subtitle": "Dalından sofranıza, Başiskele'nin en seçkin fındıklarıyla tanışın.",
+      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=2000&auto=format&fit=crop",
+      "buttonText": "Hemen Keşfet",
+      "buttonLink": "/products"
+    },
+    {
+      "id": "b-1770755182300",
+      "title": "Fındığın Bir numarası",
+      "subtitle": "biesbi",
+      "buttonText": "Hemen Keşfet",
+      "buttonLink": "/products",
+      "order": 2
+    }
+  ],
+  "admin": {
+    "username": "admin",
+    "password": "$2b$10$ZRrF12jpHih8PxqQQqpmauUabIMLAO.LUNoqN.w5VAbHZPnq9uI96"
+  },
+  "coupons": [
+    {
+      "id": "CPN-1770755440467",
+      "type": "percentage",
+      "active": true,
+      "expiry": "2026-03-12",
+      "code": "TEST1",
+      "discount": 10,
+      "createdAt": "2026-02-10T20:30:40.467Z"
+    }
+  ],
+  "materials": [
+    {
+      "id": "MAT-RAW-001",
+      "name": "Kabuklu Fındık (Sivri - Ham)",
+      "type": "Hammadde",
+      "category": "Kabuklu Fındık",
+      "variant": "Çiğ",
+      "unit": "kg",
+      "stock": 5000,
+      "minStock": 500,
+      "cost": 120,
+      "smartCode": "HAM-KAB-CIG-001",
+      "createdAt": "2026-02-17T20:49:09.969Z"
+    },
+    {
+      "id": "MAT-RAW-002",
+      "name": "Pancar Şekeri (Çuval)",
+      "type": "Hammadde",
+      "category": "Tatlandırıcı",
+      "variant": "Standart",
+      "unit": "kg",
+      "stock": 200,
+      "minStock": 50,
+      "cost": 35,
+      "smartCode": "HAM-TAT-STD-001",
+      "createdAt": "2026-02-17T20:49:09.970Z"
+    },
+    {
+      "id": "MAT-SEMI-001",
+      "name": "Naturel İç Fındık (13-15mm)",
+      "type": "Yarı Mamul",
+      "category": "İç Fındık",
+      "variant": "Çiğ",
+      "unit": "kg",
+      "stock": 1250,
+      "minStock": 200,
+      "cost": 280,
+      "smartCode": "YAR-ICF-CIG-001",
+      "createdAt": "2026-02-17T20:49:09.970Z"
+    },
+    {
+      "id": "MAT-SEMI-002",
+      "name": "Kavrulmuş İç Fındık (Çifte Kavrulmuş)",
+      "type": "Yarı Mamul",
+      "category": "İç Fındık",
+      "variant": "Kavrulmuş",
+      "unit": "kg",
+      "stock": 450,
+      "minStock": 100,
+      "cost": 320,
+      "smartCode": "YAR-ICF-KAV-001",
+      "createdAt": "2026-02-17T20:49:09.970Z"
+    },
+    {
+      "id": "MAT-SEMI-003",
+      "name": "Fındık Püresi (Ezme Bazı)",
+      "type": "Yarı Mamul",
+      "category": "İç Fındık",
+      "variant": "Ezme",
+      "unit": "kg",
+      "stock": 150,
+      "minStock": 50,
+      "cost": 340,
+      "smartCode": "YAR-ICF-EZM-001",
+      "createdAt": "2026-02-17T20:49:09.970Z"
+    },
+    {
+      "id": "MAT-PKG-001",
+      "name": "1kg Doypack Poşet (Kilitli)",
+      "type": "Ambalaj",
+      "category": "Poşet",
+      "variant": "1kg",
+      "unit": "adet",
+      "stock": 3500,
+      "minStock": 500,
+      "cost": 5.5,
+      "smartCode": "AMB-POS-1KG-001",
+      "createdAt": "2026-02-17T20:49:09.970Z"
+    },
+    {
+      "id": "MAT-PKG-002",
+      "name": "350gr Cam Kavanoz (Altıgen)",
+      "type": "Ambalaj",
+      "category": "Kavanoz",
+      "variant": "Standart",
+      "unit": "adet",
+      "stock": 800,
+      "minStock": 200,
+      "cost": 12,
+      "smartCode": "AMB-KAV-STD-001",
+      "createdAt": "2026-02-17T20:49:09.970Z"
+    },
+    {
+      "id": "MAT-PKG-003",
+      "name": "Metal Kapak (Gold - 66mm)",
+      "type": "Ambalaj",
+      "category": "Kapak",
+      "variant": "Standart",
+      "unit": "adet",
+      "stock": 1200,
+      "minStock": 200,
+      "cost": 2.5,
+      "smartCode": "AMB-KAP-STD-001",
+      "createdAt": "2026-02-17T20:49:09.970Z"
+    },
+    {
+      "id": "MAT-LBL-001",
+      "name": "Etiket - Fındık Ezmesi (Rulo)",
+      "type": "Sarf Malzeme",
+      "category": "Etiket",
+      "variant": "Standart",
+      "unit": "adet",
+      "stock": 5000,
+      "minStock": 1000,
+      "cost": 1.25,
+      "smartCode": "SAR-ETI-STD-001",
+      "createdAt": "2026-02-17T20:49:09.970Z"
+    }
+  ],
+  "settings": {
+    "siteName": "biesbifındık",
+    "categories": [
+      {
+        "id": "all",
+        "name": "Tümü"
+      },
+      {
+        "id": "syrli",
+        "name": "Sürlü"
+      },
+      {
+        "id": "kabuklu",
+        "name": "Kabuklu"
+      },
+      {
+        "id": "ic",
+        "name": "İç Fındık"
+      },
+      {
+        "id": "kavrulmush",
+        "name": "Kavrulmuş"
+      },
+      {
+        "id": "ezme",
+        "name": "Ezme"
+      }
+    ],
+    "materialTypes": [
+      "Hammadde",
+      "Yarı Mamul",
+      "Ambalaj",
+      "Sarf Malzeme"
+    ],
+    "materialKinds": [
+      "Kabuklu Fındık",
+      "İç Fındık",
+      "Tatlandırıcı",
+      "Kavanoz",
+      "Kapak",
+      "Etiket",
+      "Poşet",
+      "Kutu/Koli"
+    ],
+    "units": [
+      "kg",
+      "adet",
+      "gr",
+      "ton"
+    ],
+    "variants": [
+      "Standart",
+      "Kavrulmuş",
+      "Çiğ",
+      "Kıyılmış",
+      "Ezme",
+      "1kg",
+      "500gr"
+    ]
+  }
+}

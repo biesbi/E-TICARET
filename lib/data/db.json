@@ -1,0 +1,337 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Sürlü Fındık Premium",
+      "description": "Özenle seçilmiş, taze sürlü fındıklar. Dalından taze koparılmış lezzet.",
+      "price": 150,
+      "image": "https://images.unsplash.com/photo-1594910410762-c1122a275464?auto=format&fit=crop&q=80&w=800",
+      "category": "syrli",
+      "weight": "1 kg",
+      "stock": 50,
+      "featured": true,
+      "createdAt": "2026-02-09T12:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "Kabuklu Fındık",
+      "description": "Eski usul, doğal kabuklu fındıklar. Taze ve çıtır çıtır.",
+      "price": 120,
+      "image": "https://images.unsplash.com/photo-1510443322194-9642e05ed592?auto=format&fit=crop&q=80&w=800",
+      "category": "kabuklu",
+      "weight": "1 kg",
+      "stock": 100,
+      "featured": true,
+      "createdAt": "2026-02-09T12:00:00Z"
+    },
+    {
+      "id": "3",
+      "name": "Çiğ Fındık İçi",
+      "description": "Kavrulmamış, doğal çiğ fındık. Sağlıklı ve besleyici.",
+      "price": 180,
+      "image": "https://images.unsplash.com/photo-1601004890684-d8cbf343f87a?auto=format&fit=crop&q=80&w=800",
+      "category": "cig",
+      "weight": "500 gr",
+      "stock": 30,
+      "featured": false,
+      "createdAt": "2026-02-09T12:00:00Z"
+    },
+    {
+      "id": "4",
+      "name": "Kavrulmuş Fındık",
+      "description": "Mükemmel derecede kavrulmuş, atıştırmalıkların kralı.",
+      "price": 200,
+      "image": "https://images.unsplash.com/photo-1511252810826-a61766627581?auto=format&fit=crop&q=80&w=800",
+      "category": "kavrulmush",
+      "weight": "500 gr",
+      "stock": 40,
+      "featured": true,
+      "createdAt": "2026-02-09T12:00:00Z"
+    },
+    {
+      "id": "5",
+      "name": "Fındık Ezmesi (Sade)",
+      "description": "Katkısız, sadece fındıktan üretilen yoğun lezzet.",
+      "price": 250,
+      "image": "https://images.unsplash.com/photo-15416127027ae-4f2430261908?auto=format&fit=crop&q=80&w=800",
+      "category": "kavrulmush",
+      "weight": "400 gr",
+      "stock": 15,
+      "featured": false,
+      "createdAt": "2026-02-09T12:00:00Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-1770636758790",
+      "customerName": "Samet Baran",
+      "customerEmail": "sametbaran@ainos.com.tr",
+      "customerPhone": "sadasdas",
+      "address": "sadasdsa",
+      "city": "KOCAELI/KORFEZ",
+      "notes": "sadas",
+      "items": [
+        {
+          "product": {
+            "id": "2",
+            "name": "Kabuklu Fındık",
+            "description": "Doğal kabuklu fındıklar. Uzun süre taze kalır.",
+            "price": 120,
+            "image": "/images/kabuklu-findik.jpg",
+            "category": "kabuklu",
+            "weight": "1 kg",
+            "stock": 100,
+            "featured": true,
+            "createdAt": "2026-02-09T12:00:00Z"
+          },
+          "quantity": 1
+        }
+      ],
+      "total": 120,
+      "status": "delivered",
+      "createdAt": "2026-02-09T11:32:38.790Z",
+      "updatedAt": "2026-02-09T13:56:43.925Z"
+    },
+    {
+      "id": "ORD-1770639235869",
+      "customerName": "Samet Baran",
+      "customerEmail": "bsametbaran@hotmail.com",
+      "customerPhone": "sdaasdsa",
+      "address": "sadsa",
+      "city": "sadasda",
+      "notes": "sadsa",
+      "items": [
+        {
+          "product": {
+            "id": "1",
+            "name": "Sürlü Fındık Premium",
+            "description": "Özenle seçilmiş, taze sürlü fındıklar. Tam lezzet ve besin değeri.",
+            "price": 150,
+            "image": "/images/surlu-findik.jpg",
+            "category": "syrli",
+            "weight": "1 kg",
+            "stock": 50,
+            "featured": true,
+            "createdAt": "2026-02-09T12:00:00Z"
+          },
+          "quantity": 1
+        }
+      ],
+      "total": 150,
+      "status": "delivered",
+      "paymentMethod": "cod",
+      "createdAt": "2026-02-09T12:13:55.869Z",
+      "updatedAt": "2026-02-09T13:11:31.380Z"
+    },
+    {
+      "id": "ORD-1770644189409",
+      "customerName": "Bahri Samet Baran",
+      "customerEmail": "bsametbaran@hotmail.com",
+      "customerPhone": "05439010959",
+      "address": "Mimarsinan mahallesi Atalay sokak Petkim Park Sitesi N1/11 KOCAELİ/KÖRFEZ\nN1/11 KOCAELİ/KÖRFEZ",
+      "city": "Körfez",
+      "notes": "1111111",
+      "items": [
+        {
+          "product": {
+            "id": "2",
+            "name": "Kabuklu Fındık",
+            "description": "Eski usul, doğal kabuklu fındıklar. Taze ve çıtır çıtır.",
+            "price": 120,
+            "image": "https://images.unsplash.com/photo-1510443322194-9642e05ed592?auto=format&fit=crop&q=80&w=800",
+            "category": "kabuklu",
+            "weight": "1 kg",
+            "stock": 100,
+            "featured": true,
+            "createdAt": "2026-02-09T12:00:00Z"
+          },
+          "quantity": 2
+        }
+      ],
+      "total": 240,
+      "discount": 0,
+      "status": "delivered",
+      "paymentMethod": "cod",
+      "userId": "USR-1770642177254",
+      "createdAt": "2026-02-09T13:36:29.409Z",
+      "updatedAt": "2026-02-09T13:50:51.143Z"
+    },
+    {
+      "id": "ORD-1770644347036",
+      "customerName": "Bahri Samet Baran",
+      "customerEmail": "bsametbaran@hotmail.com",
+      "customerPhone": "05439010959",
+      "address": "Mimarsinan mahallesi Atalay sokak Petkim Park Sitesi N1/11 KOCAELİ/KÖRFEZ\nN1/11 KOCAELİ/KÖRFEZ",
+      "city": "Körfez",
+      "notes": "SADASDAS",
+      "items": [
+        {
+          "product": {
+            "id": "2",
+            "name": "Kabuklu Fındık",
+            "description": "Eski usul, doğal kabuklu fındıklar. Taze ve çıtır çıtır.",
+            "price": 120,
+            "image": "https://images.unsplash.com/photo-1510443322194-9642e05ed592?auto=format&fit=crop&q=80&w=800",
+            "category": "kabuklu",
+            "weight": "1 kg",
+            "stock": 100,
+            "featured": true,
+            "createdAt": "2026-02-09T12:00:00Z"
+          },
+          "quantity": 2
+        }
+      ],
+      "total": 240,
+      "discount": 0,
+      "status": "pending",
+      "paymentMethod": "credit_card",
+      "userId": "USR-1770642177254",
+      "createdAt": "2026-02-09T13:39:07.036Z"
+    },
+    {
+      "id": "ORD-1770644899332",
+      "customerName": "Bahri Samet Baran",
+      "customerEmail": "bsametbaran@hotmail.com",
+      "customerPhone": "05439010959",
+      "address": "Mimarsinan mahallesi Atalay sokak Petkim Park Sitesi N1/11 KOCAELİ/KÖRFEZ\nN1/11 KOCAELİ/KÖRFEZ",
+      "city": "Körfez",
+      "notes": "SADASDAS",
+      "items": [
+        {
+          "product": {
+            "id": "2",
+            "name": "Kabuklu Fındık",
+            "description": "Eski usul, doğal kabuklu fındıklar. Taze ve çıtır çıtır.",
+            "price": 120,
+            "image": "https://images.unsplash.com/photo-1510443322194-9642e05ed592?auto=format&fit=crop&q=80&w=800",
+            "category": "kabuklu",
+            "weight": "1 kg",
+            "stock": 100,
+            "featured": true,
+            "createdAt": "2026-02-09T12:00:00Z"
+          },
+          "quantity": 2
+        }
+      ],
+      "total": 240,
+      "discount": 0,
+      "status": "pending",
+      "paymentMethod": "credit_card",
+      "userId": "USR-1770642177254",
+      "createdAt": "2026-02-09T13:48:19.332Z"
+    },
+    {
+      "id": "ORD-1770646735659",
+      "customerName": "Bahri Samet Baran",
+      "customerEmail": "bsametbaran@hotmail.com",
+      "customerPhone": "05439010959",
+      "address": "Mimarsinan mahallesi Atalay sokak Petkim Park Sitesi N1/11 KOCAELİ/KÖRFEZ\nN1/11 KOCAELİ/KÖRFEZ",
+      "city": "Körfez",
+      "notes": "ss",
+      "items": [
+        {
+          "product": {
+            "id": "2",
+            "name": "Kabuklu Fındık",
+            "description": "Eski usul, doğal kabuklu fındıklar. Taze ve çıtır çıtır.",
+            "price": 120,
+            "image": "https://images.unsplash.com/photo-1510443322194-9642e05ed592?auto=format&fit=crop&q=80&w=800",
+            "category": "kabuklu",
+            "weight": "1 kg",
+            "stock": 100,
+            "featured": true,
+            "createdAt": "2026-02-09T12:00:00Z"
+          },
+          "quantity": 2
+        }
+      ],
+      "total": 240,
+      "discount": 0,
+      "status": "pending",
+      "paymentMethod": "credit_card",
+      "userId": "USR-1770642177254",
+      "createdAt": "2026-02-09T14:18:55.659Z"
+    },
+    {
+      "id": "ORD-1770646738149",
+      "customerName": "Bahri Samet Baran",
+      "customerEmail": "bsametbaran@hotmail.com",
+      "customerPhone": "05439010959",
+      "address": "Mimarsinan mahallesi Atalay sokak Petkim Park Sitesi N1/11 KOCAELİ/KÖRFEZ\nN1/11 KOCAELİ/KÖRFEZ",
+      "city": "Körfez",
+      "notes": "ss",
+      "items": [
+        {
+          "product": {
+            "id": "2",
+            "name": "Kabuklu Fındık",
+            "description": "Eski usul, doğal kabuklu fındıklar. Taze ve çıtır çıtır.",
+            "price": 120,
+            "image": "https://images.unsplash.com/photo-1510443322194-9642e05ed592?auto=format&fit=crop&q=80&w=800",
+            "category": "kabuklu",
+            "weight": "1 kg",
+            "stock": 100,
+            "featured": true,
+            "createdAt": "2026-02-09T12:00:00Z"
+          },
+          "quantity": 2
+        }
+      ],
+      "total": 240,
+      "discount": 0,
+      "status": "pending",
+      "paymentMethod": "cod",
+      "userId": "USR-1770642177254",
+      "createdAt": "2026-02-09T14:18:58.149Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "USR-1770642177254",
+      "name": "Bahri Samet Baran",
+      "email": "bsametbaran@hotmail.com",
+      "password": "$2b$10$jfz.U2h2BRhaRgGJPq4g/.H8uamfFv4gkF0nGerV3u20P6ysANC8e",
+      "role": "customer",
+      "createdAt": "2026-02-09T13:02:57.254Z"
+    }
+  ],
+  "reviews": [],
+  "banners": [
+    {
+      "id": "1",
+      "title": "Taze Başiskele Fındığı",
+      "subtitle": "Dalından sofranıza, en doğal haliyle.",
+      "image": "https://images.unsplash.com/photo-1594910410762-c1122a275464?auto=format&fit=crop&q=80&w=1200",
+      "buttonText": "Hemen Keşfet",
+      "buttonLink": "/products"
+    },
+    {
+      "id": "2",
+      "title": "Kabuklu Lezzetler",
+      "subtitle": "Geleneksel tatlar, modern sunumlarla.",
+      "image": "https://images.unsplash.com/photo-1510443322194-9642e05ed592?auto=format&fit=crop&q=80&w=1200",
+      "buttonText": "Ürünleri Gör",
+      "buttonLink": "/products?category=kabuklu"
+    }
+  ],
+  "coupons": [
+    {
+      "code": "FINDIK10",
+      "type": "percentage",
+      "value": 10,
+      "minTotal": 500,
+      "expiry": "2026-12-31"
+    },
+    {
+      "code": "OZEL20",
+      "type": "amount",
+      "value": 20,
+      "minTotal": 200,
+      "expiry": "2026-12-31"
+    }
+  ],
+  "admin": {
+    "username": "admin@biesbi.com",
+    "password": "$2b$10$EQ7q.pLCbapdpZb2bbgcceIe47xGeidyUR5ZLBD9KY2AOzVB4NLga"
+  }
+}
